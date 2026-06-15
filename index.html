@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sprinkle Water — Pure · Fresh · Delivered</title>
+<meta name="description" content="20L drinking water delivered to your home in Bengaluru. Fast, reliable, affordable.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --forest:  #1B4D2E;
+    --emerald: #2E7D32;
+    --leaf:    #4CAF50;
+    --ink:     #0D1F12;
+    --white:   #FFFFFF;
+    --glass:   rgba(255,255,255,0.07);
+    --glass-border: rgba(255,255,255,0.12);
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--ink);
+    color: var(--white);
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  /* NAV */
+  nav {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 24px 48px;
+    border-bottom: 1px solid var(--glass-border);
+  }
+  .nav-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px; font-style: italic; font-weight: 700;
+    color: var(--white);
+  }
+  .nav-brand span { color: var(--leaf); }
+  .nav-contact {
+    font-size: 13px; color: rgba(255,255,255,0.5);
+  }
+  .nav-contact a { color: rgba(255,255,255,0.7); text-decoration: none; }
+  .nav-contact a:hover { color: var(--white); }
+
+  /* HERO */
+  .hero {
+    min-height: 85vh;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center; padding: 80px 40px;
+    position: relative; overflow: hidden;
+    background: radial-gradient(ellipse at 50% 0%, rgba(46,125,50,0.2) 0%, transparent 70%);
+  }
+
+  /* Bubbles */
+  .bubble {
+    position: absolute; border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, rgba(178,235,242,0.25), rgba(76,175,80,0.08));
+    border: 1px solid rgba(178,235,242,0.15);
+    animation: rise linear infinite;
+    pointer-events: none;
+  }
+  @keyframes rise {
+    0%   { transform: translateY(0); opacity: 0; }
+    10%  { opacity: 1; }
+    90%  { opacity: 0.5; }
+    100% { transform: translateY(-90vh); opacity: 0; }
+  }
+
+  .hero-drop { font-size: 64px; margin-bottom: 24px; display: block;
+    animation: bob 3s ease-in-out infinite; }
+  @keyframes bob {
+    0%, 100% { transform: translateY(0); }
+    50%       { transform: translateY(-10px); }
+  }
+
+  .hero-headline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(44px, 7vw, 80px);
+    font-weight: 900; line-height: 1.05;
+    margin-bottom: 24px; position: relative; z-index: 1;
+  }
+  .hero-headline em { font-style: italic; color: var(--leaf); }
+
+  .hero-sub {
+    font-size: 17px; font-weight: 300; line-height: 1.75;
+    color: rgba(255,255,255,0.55); max-width: 420px;
+    margin: 0 auto 48px; position: relative; z-index: 1;
+  }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--glass); border: 1px solid var(--glass-border);
+    border-radius: 100px; padding: 10px 20px;
+    font-size: 13px; color: rgba(255,255,255,0.6);
+    margin-bottom: 32px; position: relative; z-index: 1;
+  }
+  .hero-badge .dot {
+    width: 7px; height: 7px; border-radius: 50%;
+    background: var(--leaf);
+    box-shadow: 0 0 8px var(--leaf);
+    animation: pulse 2s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50%       { opacity: 0.4; }
+  }
+
+  .hero-cta {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--leaf); color: var(--ink);
+    padding: 16px 36px; border-radius: 100px;
+    font-size: 15px; font-weight: 600; text-decoration: none;
+    box-shadow: 0 8px 32px rgba(76,175,80,0.35);
+    transition: transform 0.2s, box-shadow 0.2s;
+    position: relative; z-index: 1;
+  }
+  .hero-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(76,175,80,0.5);
+  }
+
+  /* SIMPLE 3-POINT SECTION */
+  .points {
+    max-width: 900px; margin: 0 auto;
+    padding: 80px 40px;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px;
+    background: var(--glass-border); border-radius: 24px; overflow: hidden;
+  }
+  .point {
+    background: #0F2318; padding: 40px 32px; text-align: center;
+  }
+  .point-icon { font-size: 32px; margin-bottom: 16px; display: block; }
+  .point-title { font-size: 16px; font-weight: 600; color: var(--white); margin-bottom: 8px; }
+  .point-desc { font-size: 13px; color: rgba(255,255,255,0.5); line-height: 1.65; }
+
+  /* CONTACT + LEGAL */
+  .bottom {
+    max-width: 900px; margin: 0 auto;
+    padding: 0 40px 80px;
+    display: flex; flex-direction: column; align-items: center;
+    gap: 32px; text-align: center;
+  }
+
+  .contact-block {
+    background: var(--glass); border: 1px solid var(--glass-border);
+    border-radius: 20px; padding: 40px 48px;
+    width: 100%;
+  }
+  .contact-block h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px; font-weight: 700; margin-bottom: 20px; color: var(--white);
+  }
+  .contact-items {
+    display: flex; gap: 32px; justify-content: center; flex-wrap: wrap;
+  }
+  .contact-item { font-size: 14px; color: rgba(255,255,255,0.6); }
+  .contact-item a { color: rgba(255,255,255,0.8); text-decoration: none; }
+  .contact-item a:hover { color: var(--white); }
+  .contact-label {
+    font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+    color: rgba(255,255,255,0.3); margin-bottom: 4px;
+  }
+
+  /* FOOTER */
+  footer {
+    border-top: 1px solid var(--glass-border);
+    padding: 28px 48px;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 12px;
+  }
+  .footer-copy { font-size: 12px; color: rgba(255,255,255,0.3); }
+  .footer-links { display: flex; gap: 20px; }
+  .footer-links a {
+    font-size: 12px; color: rgba(255,255,255,0.3); text-decoration: none;
+  }
+  .footer-links a:hover { color: rgba(255,255,255,0.6); }
+
+  /* PRIVACY PAGE */
+  #privacy {
+    display: none; max-width: 720px; margin: 0 auto;
+    padding: 80px 40px;
+  }
+  #privacy.active { display: block; }
+  .back-link {
+    display: inline-block; margin-bottom: 40px;
+    font-size: 14px; color: var(--leaf); text-decoration: none;
+  }
+  #privacy h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px; margin-bottom: 8px;
+  }
+  #privacy .updated { font-size: 13px; color: rgba(255,255,255,0.4); margin-bottom: 40px; }
+  #privacy h2 { font-size: 17px; font-weight: 600; color: var(--leaf); margin: 32px 0 10px; }
+  #privacy p, #privacy li {
+    font-size: 14px; line-height: 1.8; color: rgba(255,255,255,0.65);
+  }
+  #privacy ul { padding-left: 20px; margin-bottom: 12px; }
+  #privacy li { margin-bottom: 6px; }
+
+  #main.hidden { display: none; }
+
+  @media (max-width: 680px) {
+    nav { padding: 20px 24px; }
+    .hero { padding: 60px 24px; }
+    .points { grid-template-columns: 1fr; margin: 0 24px; }
+    .bottom { padding: 0 24px 60px; }
+    .contact-block { padding: 32px 24px; }
+    footer { padding: 24px; flex-direction: column; text-align: center; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .bubble, .hero-drop { animation: none; }
+  }
+</style>
+</head>
+<body>
+
+<div id="main">
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-brand">Sprinkle<span>.</span></div>
+    <div class="nav-contact">
+      Questions? <a href="tel:+919916800691">+91 99168 00691</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <!-- Bubbles -->
+    <div class="bubble" style="width:10px;height:10px;left:8%;bottom:0;animation-duration:9s;animation-delay:0s"></div>
+    <div class="bubble" style="width:16px;height:16px;left:22%;bottom:0;animation-duration:12s;animation-delay:2s"></div>
+    <div class="bubble" style="width:8px;height:8px;left:45%;bottom:0;animation-duration:7s;animation-delay:1s"></div>
+    <div class="bubble" style="width:20px;height:20px;left:68%;bottom:0;animation-duration:10s;animation-delay:3s"></div>
+    <div class="bubble" style="width:12px;height:12px;left:85%;bottom:0;animation-duration:8s;animation-delay:0.5s"></div>
+
+    <div class="hero-badge">
+      <span class="dot"></span>
+      Now serving BTM Layout &amp; SG Palya, Bengaluru
+    </div>
+
+    <span class="hero-drop">💧</span>
+
+    <h1 class="hero-headline">
+      20L water.<br>
+      <em>At your door.</em>
+    </h1>
+
+    <p class="hero-sub">
+      Pure drinking water delivered to your home — fast, reliable, and affordable.
+    </p>
+
+    <a href="mailto:hello@sprinklewater.in" class="hero-cta">
+      📩 Get in touch
+    </a>
+  </section>
+
+  <!-- 3 POINTS -->
+  <div class="points">
+    <div class="point">
+      <span class="point-icon">⚡</span>
+      <div class="point-title">Fast delivery</div>
+      <p class="point-desc">Order from your phone and get your 20L can delivered the same day, in your chosen time slot.</p>
+    </div>
+    <div class="point">
+      <span class="point-icon">📍</span>
+      <div class="point-title">Hyperlocal</div>
+      <p class="point-desc">We work with neighbourhood delivery partners who know your area and arrive on time, every time.</p>
+    </div>
+    <div class="point">
+      <span class="point-icon">💰</span>
+      <div class="point-title">Pay after delivery</div>
+      <p class="point-desc">Your payment is processed only after your water is successfully delivered. No upfront surprises.</p>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="bottom">
+    <div class="contact-block">
+      <h3>Get in touch</h3>
+      <div class="contact-items">
+        <div class="contact-item">
+          <div class="contact-label">Phone</div>
+          <a href="tel:+919916800691">+91 99168 00691</a>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Email</div>
+          <a href="mailto:hello@sprinklewater.in">hello@sprinklewater.in</a>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">WhatsApp</div>
+          <a href="https://wa.me/919916800691">Chat with us</a>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Location</div>
+          <span>Bengaluru, Karnataka</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-copy">© 2026 Sprinkle Water OPC. UDYAM-KR-03-0292256. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="#" onclick="showPrivacy();return false;">Privacy Policy</a>
+      <a href="#" onclick="showPrivacy();return false;">Terms of Service</a>
+    </div>
+  </footer>
+
+</div><!-- end main -->
+
+<!-- PRIVACY POLICY -->
+<div id="privacy">
+  <a href="#" class="back-link" onclick="hidePrivacy();return false;">← Back</a>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: June 2026</p>
+
+  <p>Sprinkle Water OPC ("we", "our", or "us") operates a mobile application for 20-litre drinking water delivery in Bengaluru. This Privacy Policy explains how we collect, use, and protect your personal information.</p>
+
+  <h2>Information We Collect</h2>
+  <ul>
+    <li><strong>Phone number</strong> — for OTP-based login and delivery coordination</li>
+    <li><strong>Name</strong> — to personalise your account</li>
+    <li><strong>Delivery area</strong> — to assign a nearby delivery partner</li>
+    <li><strong>Order history</strong> — to show past orders and process refunds</li>
+    <li><strong>Wallet balance</strong> — to process payments after delivery</li>
+    <li><strong>Device push token</strong> — to send order status notifications</li>
+  </ul>
+
+  <h2>How We Use Your Information</h2>
+  <ul>
+    <li>To verify your identity via OTP</li>
+    <li>To assign and coordinate delivery</li>
+    <li>To process payments and refunds</li>
+    <li>To send order status notifications</li>
+    <li>To improve our service</li>
+  </ul>
+
+  <h2>Data Sharing</h2>
+  <p>We do not sell your data. Limited sharing occurs only as needed:</p>
+  <ul>
+    <li><strong>Delivery partners</strong> — receive order details and delivery area only</li>
+    <li><strong>Twilio</strong> — receives your phone number to send OTP SMS</li>
+    <li><strong>Razorpay</strong> — processes payment transactions securely</li>
+    <li><strong>Firebase / Expo</strong> — delivers push notifications to your device</li>
+  </ul>
+
+  <h2>Data Retention</h2>
+  <p>We retain your data while your account is active. To request deletion, email us at hello@sprinklewater.in.</p>
+
+  <h2>Security</h2>
+  <p>We use encrypted connections (HTTPS), row-level database security, and OTP-based authentication to protect your data.</p>
+
+  <h2>Your Rights</h2>
+  <ul>
+    <li>Access or correct your personal data</li>
+    <li>Request deletion of your account</li>
+    <li>Withdraw consent by deleting the app</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>
+    <strong>Email:</strong> hello@sprinklewater.in<br>
+    <strong>Phone:</strong> +91 99168 00691<br>
+    <strong>Address:</strong> Bengaluru, Karnataka, India
+  </p>
+
+  <h2>Updates</h2>
+  <p>We may update this policy. Changes will be reflected on this page with a new "Last updated" date.</p>
+</div>
+
+<script>
+  function showPrivacy() {
+    document.getElementById('main').classList.add('hidden');
+    document.getElementById('privacy').classList.add('active');
+    window.scrollTo(0, 0);
+  }
+  function hidePrivacy() {
+    document.getElementById('main').classList.remove('hidden');
+    document.getElementById('privacy').classList.remove('active');
+    window.scrollTo(0, 0);
+  }
+</script>
+</body>
+</html>
