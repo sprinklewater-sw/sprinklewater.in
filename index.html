@@ -26,8 +26,6 @@
     overflow-x: hidden;
     min-height: 100vh;
   }
-
-  /* NAV */
   nav {
     display: flex; align-items: center; justify-content: space-between;
     padding: 24px 48px;
@@ -39,13 +37,9 @@
     color: var(--white);
   }
   .nav-brand span { color: var(--leaf); }
-  .nav-contact {
-    font-size: 13px; color: rgba(255,255,255,0.5);
-  }
+  .nav-contact { font-size: 13px; color: rgba(255,255,255,0.5); }
   .nav-contact a { color: rgba(255,255,255,0.7); text-decoration: none; }
   .nav-contact a:hover { color: var(--white); }
-
-  /* HERO */
   .hero {
     min-height: 85vh;
     display: flex; flex-direction: column;
@@ -54,8 +48,6 @@
     position: relative; overflow: hidden;
     background: radial-gradient(ellipse at 50% 0%, rgba(46,125,50,0.2) 0%, transparent 70%);
   }
-
-  /* Bubbles */
   .bubble {
     position: absolute; border-radius: 50%;
     background: radial-gradient(circle at 30% 30%, rgba(178,235,242,0.25), rgba(76,175,80,0.08));
@@ -69,14 +61,8 @@
     90%  { opacity: 0.5; }
     100% { transform: translateY(-90vh); opacity: 0; }
   }
-
-  .hero-drop { font-size: 64px; margin-bottom: 24px; display: block;
-    animation: bob 3s ease-in-out infinite; }
-  @keyframes bob {
-    0%, 100% { transform: translateY(0); }
-    50%       { transform: translateY(-10px); }
-  }
-
+  .hero-drop { font-size: 64px; margin-bottom: 24px; display: block; animation: bob 3s ease-in-out infinite; }
+  @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
   .hero-headline {
     font-family: 'Playfair Display', serif;
     font-size: clamp(44px, 7vw, 80px);
@@ -84,13 +70,11 @@
     margin-bottom: 24px; position: relative; z-index: 1;
   }
   .hero-headline em { font-style: italic; color: var(--leaf); }
-
   .hero-sub {
     font-size: 17px; font-weight: 300; line-height: 1.75;
     color: rgba(255,255,255,0.55); max-width: 420px;
     margin: 0 auto 48px; position: relative; z-index: 1;
   }
-
   .hero-badge {
     display: inline-flex; align-items: center; gap: 10px;
     background: var(--glass); border: 1px solid var(--glass-border);
@@ -100,15 +84,10 @@
   }
   .hero-badge .dot {
     width: 7px; height: 7px; border-radius: 50%;
-    background: var(--leaf);
-    box-shadow: 0 0 8px var(--leaf);
+    background: var(--leaf); box-shadow: 0 0 8px var(--leaf);
     animation: pulse 2s ease-in-out infinite;
   }
-  @keyframes pulse {
-    0%, 100% { opacity: 1; }
-    50%       { opacity: 0.4; }
-  }
-
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
   .hero-cta {
     display: inline-flex; align-items: center; gap: 8px;
     background: var(--leaf); color: var(--ink);
@@ -118,45 +97,30 @@
     transition: transform 0.2s, box-shadow 0.2s;
     position: relative; z-index: 1;
   }
-  .hero-cta:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 12px 40px rgba(76,175,80,0.5);
-  }
-
-  /* SIMPLE 3-POINT SECTION */
+  .hero-cta:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(76,175,80,0.5); }
   .points {
-    max-width: 900px; margin: 0 auto;
-    padding: 80px 40px;
+    max-width: 900px; margin: 0 auto; padding: 80px 40px;
     display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px;
     background: var(--glass-border); border-radius: 24px; overflow: hidden;
   }
-  .point {
-    background: #0F2318; padding: 40px 32px; text-align: center;
-  }
+  .point { background: #0F2318; padding: 40px 32px; text-align: center; }
   .point-icon { font-size: 32px; margin-bottom: 16px; display: block; }
   .point-title { font-size: 16px; font-weight: 600; color: var(--white); margin-bottom: 8px; }
   .point-desc { font-size: 13px; color: rgba(255,255,255,0.5); line-height: 1.65; }
-
-  /* CONTACT + LEGAL */
   .bottom {
-    max-width: 900px; margin: 0 auto;
-    padding: 0 40px 80px;
+    max-width: 900px; margin: 0 auto; padding: 0 40px 80px;
     display: flex; flex-direction: column; align-items: center;
     gap: 32px; text-align: center;
   }
-
   .contact-block {
     background: var(--glass); border: 1px solid var(--glass-border);
-    border-radius: 20px; padding: 40px 48px;
-    width: 100%;
+    border-radius: 20px; padding: 40px 48px; width: 100%;
   }
   .contact-block h3 {
     font-family: 'Playfair Display', serif;
     font-size: 22px; font-weight: 700; margin-bottom: 20px; color: var(--white);
   }
-  .contact-items {
-    display: flex; gap: 32px; justify-content: center; flex-wrap: wrap;
-  }
+  .contact-items { display: flex; gap: 32px; justify-content: center; flex-wrap: wrap; }
   .contact-item { font-size: 14px; color: rgba(255,255,255,0.6); }
   .contact-item a { color: rgba(255,255,255,0.8); text-decoration: none; }
   .contact-item a:hover { color: var(--white); }
@@ -164,8 +128,6 @@
     font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
     color: rgba(255,255,255,0.3); margin-bottom: 4px;
   }
-
-  /* FOOTER */
   footer {
     border-top: 1px solid var(--glass-border);
     padding: 28px 48px;
@@ -174,35 +136,18 @@
   }
   .footer-copy { font-size: 12px; color: rgba(255,255,255,0.3); }
   .footer-links { display: flex; gap: 20px; }
-  .footer-links a {
-    font-size: 12px; color: rgba(255,255,255,0.3); text-decoration: none;
-  }
+  .footer-links a { font-size: 12px; color: rgba(255,255,255,0.3); text-decoration: none; }
   .footer-links a:hover { color: rgba(255,255,255,0.6); }
-
-  /* PRIVACY PAGE */
-  #privacy {
-    display: none; max-width: 720px; margin: 0 auto;
-    padding: 80px 40px;
-  }
-  #privacy.active { display: block; }
-  .back-link {
-    display: inline-block; margin-bottom: 40px;
-    font-size: 14px; color: var(--leaf); text-decoration: none;
-  }
-  #privacy h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: 36px; margin-bottom: 8px;
-  }
-  #privacy .updated { font-size: 13px; color: rgba(255,255,255,0.4); margin-bottom: 40px; }
-  #privacy h2 { font-size: 17px; font-weight: 600; color: var(--leaf); margin: 32px 0 10px; }
-  #privacy p, #privacy li {
-    font-size: 14px; line-height: 1.8; color: rgba(255,255,255,0.65);
-  }
-  #privacy ul { padding-left: 20px; margin-bottom: 12px; }
-  #privacy li { margin-bottom: 6px; }
-
+  #privacy, #terms, #refund { display: none; max-width: 720px; margin: 0 auto; padding: 80px 40px; }
+  #privacy.active, #terms.active, #refund.active { display: block; }
+  .back-link { display: inline-block; margin-bottom: 40px; font-size: 14px; color: var(--leaf); text-decoration: none; }
+  #privacy h1, #terms h1, #refund h1 { font-family: 'Playfair Display', serif; font-size: 36px; margin-bottom: 8px; }
+  #privacy .updated, #terms .updated, #refund .updated { font-size: 13px; color: rgba(255,255,255,0.4); margin-bottom: 40px; }
+  #privacy h2, #terms h2, #refund h2 { font-size: 17px; font-weight: 600; color: var(--leaf); margin: 32px 0 10px; }
+  #privacy p, #privacy li, #terms p, #terms li, #refund p, #refund li { font-size: 14px; line-height: 1.8; color: rgba(255,255,255,0.65); }
+  #privacy ul, #terms ul, #refund ul { padding-left: 20px; margin-bottom: 12px; }
+  #privacy li, #terms li, #refund li { margin-bottom: 6px; }
   #main.hidden { display: none; }
-
   @media (max-width: 680px) {
     nav { padding: 20px 24px; }
     .hero { padding: 60px 24px; }
@@ -211,27 +156,18 @@
     .contact-block { padding: 32px 24px; }
     footer { padding: 24px; flex-direction: column; text-align: center; }
   }
-
-  @media (prefers-reduced-motion: reduce) {
-    .bubble, .hero-drop { animation: none; }
-  }
+  @media (prefers-reduced-motion: reduce) { .bubble, .hero-drop { animation: none; } }
 </style>
 </head>
 <body>
 
 <div id="main">
-
-  <!-- NAV -->
   <nav>
     <div class="nav-brand">Sprinkle<span>.</span></div>
-    <div class="nav-contact">
-      Questions? <a href="tel:+919916800691">+91 99168 00691</a>
-    </div>
+    <div class="nav-contact">Questions? <a href="tel:+919916800691">+91 99168 00691</a></div>
   </nav>
 
-  <!-- HERO -->
   <section class="hero">
-    <!-- Bubbles -->
     <div class="bubble" style="width:10px;height:10px;left:8%;bottom:0;animation-duration:9s;animation-delay:0s"></div>
     <div class="bubble" style="width:16px;height:16px;left:22%;bottom:0;animation-duration:12s;animation-delay:2s"></div>
     <div class="bubble" style="width:8px;height:8px;left:45%;bottom:0;animation-duration:7s;animation-delay:1s"></div>
@@ -245,21 +181,13 @@
 
     <span class="hero-drop">💧</span>
 
-    <h1 class="hero-headline">
-      20L water.<br>
-      <em>At your door.</em>
-    </h1>
+    <h1 class="hero-headline">20L water.<br><em>At your door.</em></h1>
 
-    <p class="hero-sub">
-      Pure drinking water delivered to your home — fast, reliable, and affordable.
-    </p>
+    <p class="hero-sub">Pure drinking water delivered to your home — fast, reliable, and affordable.</p>
 
-    <a href="mailto:hello@sprinklewater.in" class="hero-cta">
-      📩 Get in touch
-    </a>
+    <a href="mailto:hello@sprinklewater.in" class="hero-cta">📩 Get in touch</a>
   </section>
 
-  <!-- 3 POINTS -->
   <div class="points">
     <div class="point">
       <span class="point-icon">⚡</span>
@@ -278,43 +206,28 @@
     </div>
   </div>
 
-  <!-- CONTACT -->
   <div class="bottom">
     <div class="contact-block">
       <h3>Get in touch</h3>
       <div class="contact-items">
-        <div class="contact-item">
-          <div class="contact-label">Phone</div>
-          <a href="tel:+919916800691">+91 99168 00691</a>
-        </div>
-        <div class="contact-item">
-          <div class="contact-label">Email</div>
-          <a href="mailto:hello@sprinklewater.in">hello@sprinklewater.in</a>
-        </div>
-        <div class="contact-item">
-          <div class="contact-label">WhatsApp</div>
-          <a href="https://wa.me/919916800691">Chat with us</a>
-        </div>
-        <div class="contact-item">
-          <div class="contact-label">Location</div>
-          <span>Bengaluru, Karnataka</span>
-        </div>
+        <div class="contact-item"><div class="contact-label">Phone</div><a href="tel:+919916800691">+91 99168 00691</a></div>
+        <div class="contact-item"><div class="contact-label">Email</div><a href="mailto:hello@sprinklewater.in">hello@sprinklewater.in</a></div>
+        <div class="contact-item"><div class="contact-label">WhatsApp</div><a href="https://wa.me/919916800691">Chat with us</a></div>
+        <div class="contact-item"><div class="contact-label">Location</div><span>Bengaluru, Karnataka</span></div>
       </div>
     </div>
   </div>
 
-  <!-- FOOTER -->
   <footer>
     <div class="footer-copy">© 2026 Sprinkle Water OPC. UDYAM-KR-03-0292256. All rights reserved.</div>
     <div class="footer-links">
       <a href="#" onclick="showPrivacy();return false;">Privacy Policy</a>
-      <a href="#" onclick="showPrivacy();return false;">Terms of Service</a>
+      <a href="#" onclick="showTerms();return false;">Terms of Service</a>
+      <a href="#" onclick="showRefund();return false;">Refund &amp; Cancellation Policy</a>
     </div>
   </footer>
+</div>
 
-</div><!-- end main -->
-
-<!-- PRIVACY POLICY -->
 <div id="privacy">
   <a href="#" class="back-link" onclick="hidePrivacy();return false;">← Back</a>
   <h1>Privacy Policy</h1>
@@ -364,25 +277,142 @@
   </ul>
 
   <h2>Contact</h2>
-  <p>
-    <strong>Email:</strong> hello@sprinklewater.in<br>
-    <strong>Phone:</strong> +91 99168 00691<br>
-    <strong>Address:</strong> Bengaluru, Karnataka, India
-  </p>
+  <p><strong>Email:</strong> hello@sprinklewater.in<br><strong>Phone:</strong> +91 99168 00691<br><strong>Address:</strong> Bengaluru, Karnataka, India</p>
 
   <h2>Updates</h2>
   <p>We may update this policy. Changes will be reflected on this page with a new "Last updated" date.</p>
 </div>
 
+<div id="terms">
+  <a href="#" class="back-link" onclick="hideTerms();return false;">← Back</a>
+  <h1>Terms of Service</h1>
+  <p class="updated">Last updated: June 2026</p>
+
+  <p>These Terms of Service ("Terms") govern your use of the Sprinkle Water mobile application and website, operated by Sprinkle Water OPC ("we", "our", or "us"). By creating an account or placing an order, you agree to these Terms.</p>
+
+  <h2>Our Service</h2>
+  <p>Sprinkle Water is a hyperlocal platform connecting customers with local delivery partners ("vendors") for 20-litre drinking water can delivery in Bengaluru. We facilitate orders, payments, and delivery coordination; delivery is fulfilled by independent local vendors operating within our network.</p>
+
+  <h2>Orders &amp; Delivery</h2>
+  <ul>
+    <li>Orders are placed through the app and assigned to the nearest available vendor.</li>
+    <li>Delivery slots are estimates; actual delivery times may vary due to traffic, weather, or vendor availability.</li>
+    <li>You must provide an accurate delivery address and be reachable to receive your order.</li>
+    <li>If a vendor is unable to fulfil an order, we will attempt to reassign it to another vendor or notify you of the delay.</li>
+  </ul>
+
+  <h2>Pricing &amp; Payments</h2>
+  <ul>
+    <li>Prices for water cans and related products are displayed in the app and may be updated from time to time.</li>
+    <li>A refundable deposit applies to new 20L cans, as shown at checkout.</li>
+    <li>Payment can be made via UPI, card, cash on delivery, or prepaid wallet/can-pack balance, as available in the app.</li>
+    <li>For cash-on-delivery and pay-after-delivery orders, payment is collected only after successful delivery.</li>
+    <li>Prepaid can packs are non-transferable credits tied to your account and do not expire.</li>
+  </ul>
+
+  <h2>Cancellations &amp; Refunds</h2>
+  <p>Cancellations, refunds, and deposit returns are governed by our separate <a href="#" onclick="showRefund();return false;" style="color:var(--leaf);">Refund &amp; Cancellation Policy</a>.</p>
+
+  <h2>Your Responsibilities</h2>
+  <ul>
+    <li>Provide accurate account, address, and contact information.</li>
+    <li>Treat delivery partners with courtesy and respect.</li>
+    <li>Use the app only for lawful, personal, or household water delivery purposes.</li>
+  </ul>
+
+  <h2>Vendor Relationship</h2>
+  <p>Vendors are independent local partners and not employees of Sprinkle Water OPC. While we vet and monitor vendor performance, the actual delivery service is performed by these independent partners.</p>
+
+  <h2>Limitation of Liability</h2>
+  <p>We strive to ensure reliable service but do not guarantee uninterrupted or error-free delivery. To the extent permitted by law, Sprinkle Water OPC is not liable for indirect or incidental damages arising from delays, vendor conduct, or service interruptions beyond our reasonable control.</p>
+
+  <h2>Changes to These Terms</h2>
+  <p>We may update these Terms from time to time. Continued use of the app after changes are posted constitutes acceptance of the updated Terms.</p>
+
+  <h2>Contact</h2>
+  <p><strong>Email:</strong> hello@sprinklewater.in<br><strong>Phone:</strong> +91 99168 00691<br><strong>Address:</strong> Bengaluru, Karnataka, India</p>
+</div>
+
+<div id="refund">
+  <a href="#" class="back-link" onclick="hideRefund();return false;">← Back</a>
+  <h1>Refund &amp; Cancellation Policy</h1>
+  <p class="updated">Last updated: June 2026</p>
+
+  <p>This policy explains how cancellations, refunds, and deposit returns work for orders placed on the Sprinkle Water app.</p>
+
+  <h2>Order Cancellation</h2>
+  <ul>
+    <li>You can cancel an order free of charge any time before a vendor has accepted it.</li>
+    <li>Once a vendor has accepted your order and is on the way, it generally cannot be cancelled. Please contact us if you have an urgent issue and we will try to assist.</li>
+  </ul>
+
+  <h2>Refundable Can Deposit</h2>
+  <ul>
+    <li>A refundable deposit is charged when you receive a new 20L can (shown clearly at checkout).</li>
+    <li>This deposit is returned to your wallet when you return the empty can to your vendor in good, undamaged condition.</li>
+    <li>Deposits are not refunded for cans that are lost, damaged, or not returned.</li>
+  </ul>
+
+  <h2>Prepaid Can Packs</h2>
+  <ul>
+    <li>5-Can and 10-Can prepaid packs are non-refundable once purchased, except in cases of a technical error (e.g. duplicate charge) or where required by law.</li>
+    <li>Pack credits do not expire and can be used for future orders at any time.</li>
+  </ul>
+
+  <h2>Failed or Incorrect Deliveries</h2>
+  <ul>
+    <li>If your order is not delivered, delivered incorrectly, or delivered with a damaged/contaminated can, contact us within 24 hours at hello@sprinklewater.in or call +91 99168 00691.</li>
+    <li>Once verified, we will process a full refund to your original payment method or Sprinkle Water wallet, whichever you prefer.</li>
+  </ul>
+
+  <h2>Refund Timelines</h2>
+  <ul>
+    <li><strong>Wallet refunds</strong> — credited instantly to your Sprinkle Water wallet upon approval.</li>
+    <li><strong>UPI/Card refunds</strong> — processed within 5–7 business days to your original payment method, subject to your bank/payment provider's processing time.</li>
+  </ul>
+
+  <h2>Payment Disputes</h2>
+  <p>If you believe you were charged incorrectly or have any payment-related dispute, email hello@sprinklewater.in with your order details. We aim to resolve all disputes within 7 business days.</p>
+
+  <h2>Contact</h2>
+  <p><strong>Email:</strong> hello@sprinklewater.in<br><strong>Phone:</strong> +91 99168 00691<br><strong>Address:</strong> Bengaluru, Karnataka, India</p>
+</div>
+
 <script>
   function showPrivacy() {
     document.getElementById('main').classList.add('hidden');
+    document.getElementById('terms').classList.remove('active');
+    document.getElementById('refund').classList.remove('active');
     document.getElementById('privacy').classList.add('active');
     window.scrollTo(0, 0);
   }
   function hidePrivacy() {
     document.getElementById('main').classList.remove('hidden');
     document.getElementById('privacy').classList.remove('active');
+    window.scrollTo(0, 0);
+  }
+  function showTerms() {
+    document.getElementById('main').classList.add('hidden');
+    document.getElementById('privacy').classList.remove('active');
+    document.getElementById('refund').classList.remove('active');
+    document.getElementById('terms').classList.add('active');
+    window.scrollTo(0, 0);
+  }
+  function hideTerms() {
+    document.getElementById('main').classList.remove('hidden');
+    document.getElementById('terms').classList.remove('active');
+    window.scrollTo(0, 0);
+  }
+  function showRefund() {
+    document.getElementById('main').classList.add('hidden');
+    document.getElementById('privacy').classList.remove('active');
+    document.getElementById('terms').classList.remove('active');
+    document.getElementById('refund').classList.add('active');
+    window.scrollTo(0, 0);
+  }
+  function hideRefund() {
+    document.getElementById('main').classList.remove('hidden');
+    document.getElementById('refund').classList.remove('active');
     window.scrollTo(0, 0);
   }
 </script>
